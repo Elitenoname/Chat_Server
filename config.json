@@ -1,0 +1,10 @@
+{
+    "Server": {
+        "Host": "127.0.0.1",
+        "Port": 8765
+    },
+    "Logging": {
+        "console": true,
+        "File": "server.log"
+    }
+}
